@@ -14,7 +14,7 @@ See [input.xls](https://github.com/AlexeiHelmes/h14r.me/blob/master/src/test/res
 2. Audatex jira communication
 
 **Authentification:**
-http request (POST https://jira.audatex.com/jira/login.jsp os_username=... os_password=…)
+http request (POST https://jira.xxx.com/jira/login.jsp os_username=... os_password=…)
 
 **XLSX report:**
-https://jira.audatex.com/jira/secure/TempoUserBoard!excel.jspa?v=1&periodType=FLEX&periodView=DATES&from=01/Dec/15&to=29/Dec/15
+https://jira.xxx.com/jira/secure/TempoUserBoard!excel.jspa?v=1&periodType=FLEX&periodView=DATES&from=01/Dec/15&to=29/Dec/15
