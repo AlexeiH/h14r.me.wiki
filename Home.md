@@ -4,6 +4,7 @@ How to run:
 >mvn jfx:run
 
 [Configuration](https://github.com/AlexeiH/h14r.me/blob/master/src/main/resources/configuration.properties)
+(Don't promote your personal settings!)
 
 [Development](https://github.com/AlexeiHelmes/h14r.me/wiki/Development-Guideline)
 
